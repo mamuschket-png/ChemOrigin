@@ -1,0 +1,81 @@
+ID,compound_class
+ID_10437_ESIpos,Amines
+ID_10437_ESIpos,Organic nitrogen compounds
+ID_10437_ESIpos,Organoheterocyclic compounds
+ID_10437_ESIpos,Organonitrogen compounds
+ID_10437_ESIpos,Organopnictogen compounds
+ID_10437_ESIpos,Secondary amines
+ID_33441_ESIpos,Alkyl fluorides
+ID_33441_ESIpos,Alkyl halides
+ID_33441_ESIpos,Dialkyl ethers
+ID_33441_ESIpos,Dialkylthioethers
+ID_33441_ESIpos,Organic nitrogen compounds
+ID_33441_ESIpos,Organic oxygen compounds
+ID_33441_ESIpos,Organofluorides
+ID_33441_ESIpos,Organohalogen compounds
+ID_33441_ESIpos,Organonitrogen compounds
+ID_33441_ESIpos,Organooxygen compounds
+ID_33441_ESIpos,Organosulfur compounds
+ID_33441_ESIpos,Oxime ethers
+ID_33441_ESIpos,Oximes
+ID_33441_ESIpos,Thioethers
+ID_46232_ESIneg,14-hydroxysteroids
+ID_46232_ESIneg,6-oxosteroids
+ID_46232_ESIneg,Acetals
+ID_46232_ESIneg,Alcohols and polyols
+ID_46232_ESIneg,"Bile acids, alcohols and derivatives"
+ID_46232_ESIneg,Cyclic alcohols and derivatives
+ID_46232_ESIneg,Cyclic ketones
+ID_46232_ESIneg,Delta-7-steroids
+ID_46232_ESIneg,"Hydroxy bile acids, alcohols and derivatives"
+ID_46232_ESIneg,Hydroxysteroids
+ID_46232_ESIneg,Ketones
+ID_46232_ESIneg,Lipids and lipid-like molecules
+ID_46232_ESIneg,Organic oxygen compounds
+ID_46232_ESIneg,Organoheterocyclic compounds
+ID_46232_ESIneg,Organooxygen compounds
+ID_46232_ESIneg,Oxacyclic compounds
+ID_46232_ESIneg,Oxosteroids
+ID_46232_ESIneg,Steroids and steroid derivatives
+ID_59116_ESIneg,Acetals
+ID_59116_ESIneg,Alcohols and polyols
+ID_59116_ESIneg,"Bile acids, alcohols and derivatives"
+ID_59116_ESIneg,Carbohydrates and carbohydrate conjugates
+ID_59116_ESIneg,Carboxylic acid derivatives
+ID_59116_ESIneg,Carboxylic acid esters
+ID_59116_ESIneg,Carboxylic acids and derivatives
+ID_59116_ESIneg,Cyclic alcohols and derivatives
+ID_59116_ESIneg,Cycloartanols and derivatives
+ID_59116_ESIneg,Glycosyl compounds
+ID_59116_ESIneg,Hydroxysteroids
+ID_59116_ESIneg,Lipids and lipid-like molecules
+ID_59116_ESIneg,Monosaccharides
+ID_59116_ESIneg,O-glycosyl compounds
+ID_59116_ESIneg,Organic oxygen compounds
+ID_59116_ESIneg,Organoheterocyclic compounds
+ID_59116_ESIneg,Organooxygen compounds
+ID_59116_ESIneg,Oxacyclic compounds
+ID_59116_ESIneg,Oxanes
+ID_59116_ESIneg,Prenol lipids
+ID_59116_ESIneg,Steroidal glycosides
+ID_59116_ESIneg,Steroidal saponins
+ID_59116_ESIneg,Steroids and steroid derivatives
+ID_59116_ESIneg,Triterpenoids
+ID_71738_ESIpos,"1,3,5-triazines"
+ID_71738_ESIpos,Alkyl fluorides
+ID_71738_ESIpos,Alkyl halides
+ID_71738_ESIpos,Azoles
+ID_71738_ESIpos,Heteroaromatic compounds
+ID_71738_ESIpos,Organic nitrogen compounds
+ID_71738_ESIpos,Organic oxygen compounds
+ID_71738_ESIpos,Organic sulfonic acids and derivatives
+ID_71738_ESIpos,Organofluorides
+ID_71738_ESIpos,Organohalogen compounds
+ID_71738_ESIpos,Organoheterocyclic compounds
+ID_71738_ESIpos,Organonitrogen compounds
+ID_71738_ESIpos,Organooxygen compounds
+ID_71738_ESIpos,Organosulfonic acids and derivatives
+ID_71738_ESIpos,Organosulfur compounds
+ID_71738_ESIpos,Sulfonyls
+ID_71738_ESIpos,Triazines
+ID_71738_ESIpos,Triazoles
